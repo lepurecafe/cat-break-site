@@ -179,6 +179,7 @@ body:lang(ja) { word-break:normal; line-break:strict; }
 .start { border-block-start:1px solid var(--color-rule); display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:var(--gap-columns); align-items:center; }
 .start h2 { font-size:clamp(42px,4.3vw,68px); }
 .start img { width:100%; }
+.start > img[data-alt="sleeping"] { filter:brightness(.86) saturate(1.66) contrast(1.08); }
 .start p { margin-block-start:var(--space-md); }
 .start .primary { margin-block-start:var(--space-xl); }
 .start small { display:block; margin-block-start:var(--space-md); font-size:15px; color:var(--color-muted); }
