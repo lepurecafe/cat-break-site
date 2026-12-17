@@ -7,23 +7,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lepurecafe.github.io/cat-break-site/">
   <meta property="og:image" content="https://lepurecafe.github.io/cat-break-site/little-visit/20261212/film-cover.jpg">
-  <script>
-  (() => {
-    const url=new URL(location.href);
-    const oldLocale=url.hash.match(/-(en|ko|ja|fr)$/)?.[1] || url.searchParams.get('lang');
-    if(oldLocale==='fr' && !/^#(privacy|support)-/.test(url.hash)){
-      location.replace('cat-break.html'+url.search+url.hash);
-    }
-  })();
-  </script>
   <title>Little Visit, new friends for your Mac this January</title>
   <meta name="description" content="Meet Milo and Sunny. They stop by your Mac when it’s time for a break.">
   <meta property="og:title" content="Little Visit, new friends for your Mac this January">
   <meta property="og:description" content="Meet Milo and Sunny. They stop by your Mac when it’s time for a break.">
   <link rel="icon" href="little-visit/20261212/little-visit.png">
-  <link rel="stylesheet" href="little-visit/20261212/site.css">
+  <link rel="stylesheet" href="little-visit/20261218/site.css">
 </head>
-<body id="top" data-edition="teaser" data-launch="2027-01-15T00:00:00+09:00">
+<body id="top" data-legacy="cat-break.html" data-edition="teaser" data-launch="2027-01-15T00:00:00+09:00">
 <a class="skip" href="#main" data-copy="skip">Skip to content</a>
 <header class="container">
   <nav data-label="nav" aria-label="Main menu">
@@ -33,6 +24,9 @@
       <a href="?lang=en" hreflang="en" lang="en" aria-current="true">English</a>
       <a href="?lang=ko" hreflang="ko" lang="ko">한국어</a>
       <a href="?lang=ja" hreflang="ja" lang="ja">日本語</a>
+      <a href="?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+      <a href="?lang=zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+      <select data-label="language" aria-label="Language"><option value="en" lang="en">English</option><option value="ko" lang="ko">한국어</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option></select>
     </div>
   </nav>
 </header>
@@ -42,8 +36,8 @@
       <h1 id="name" lang="en"><span>Little V<span class="dotspace">i</span>sit</span></h1>
       <div class="walk"><img width="980" height="526" src="little-visit/20261212/milo.png" data-alt="walk" alt="Milo, an orange tabby, walks across the Little Visit lettering." fetchpriority="high"></div>
     </div>
-    <p class="message"><span data-copy="firstSoon">A new year, </span><span data-copy="secondSoon">new friends on your Mac.</span></p>
-    <div class="actions"><a class="primary" href="#start" data-copy="getSoon">Planned for January 15</a></div>
+    <p class="message"><span data-copy="firstSoon">This year, take a break </span><span data-copy="secondSoon">with a friend on your Mac.</span></p>
+    <div class="actions"><a class="primary" href="#tour" data-copy="getSoon">Explore the app</a><time datetime="2027-01-15" data-copy="dateSoon">Planned for January 15</time></div>
   </section>
   <section class="cinema" id="film" data-label="campaign" aria-label="Milo steps from a sunlit desk into a Mac.">
     <div class="reel">
@@ -57,16 +51,16 @@
       <div class="arrows" hidden><button type="button" class="round prev" data-label="prev" aria-label="Previous screenshot"><svg aria-hidden="true" viewBox="0 0 24 24" height="24" width="24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" class="round next" data-label="next" aria-label="Next screenshot"><svg aria-hidden="true" viewBox="0 0 24 24" height="24" width="24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75"><path d="m9 5 7 7-7 7"/></svg></button></div>
     </div>
     <ul class="screens" data-label="screens" aria-label="Little Visit on Mac">
-        <li><a class="screen" data-shot="01-little-break" href="little-visit/20261212/screenshots/en-US/01-little-break.png" target="_blank" rel="noopener" data-label="01-little-break" aria-label="Enlarge First visit"><img loading="lazy" src="little-visit/20261212/screenshots/en-US/01-little-break.png" data-alt="01-little-breakAlt" alt="First visit. Milo walks onto your document when it’s time for a break." width="2880" height="1800"></a></li>
-        <li><a class="screen" data-shot="02-my-friends" href="little-visit/20261212/screenshots/en-US/02-my-friends.png" target="_blank" rel="noopener" data-label="02-my-friends" aria-label="Enlarge My Friends"><img loading="lazy" src="little-visit/20261212/screenshots/en-US/02-my-friends.png" data-alt="02-my-friendsAlt" alt="My Friends. Choose a friend or turn on surprise visits in the menu bar." width="2880" height="1800"></a></li>
-        <li><a class="screen" data-shot="05-break-schedule" href="little-visit/20261212/screenshots/en-US/05-break-schedule.png" target="_blank" rel="noopener" data-label="05-break-schedule" aria-label="Enlarge Break schedule"><img loading="lazy" src="little-visit/20261212/screenshots/en-US/05-break-schedule.png" data-alt="05-break-scheduleAlt" alt="Break schedule. Choose the time between visits and the length of each break." width="2880" height="1800"></a></li>
-        <li><a class="screen" data-shot="04-meet-sunny" href="little-visit/20261212/screenshots/en-US/04-meet-sunny.png" target="_blank" rel="noopener" data-label="04-meet-sunny" aria-label="Enlarge Meet Sunny"><img loading="lazy" src="little-visit/20261212/screenshots/en-US/04-meet-sunny.png" data-alt="04-meet-sunnyAlt" alt="Meet Sunny. Sunny greets you with a paw. Preview any friend before choosing." width="2880" height="1800"></a></li>
-        <li><a class="screen" data-shot="03-discover-friends" href="little-visit/20261212/screenshots/en-US/03-discover-friends.png" target="_blank" rel="noopener" data-label="03-discover-friends" aria-label="Enlarge Discover Friends"><img loading="lazy" src="little-visit/20261212/screenshots/en-US/03-discover-friends.png" data-alt="03-discover-friendsAlt" alt="Discover Friends. Find individual friends, the Cat Pack and the Shiba Pack." width="2880" height="1800"></a></li>
+        <li><a class="screen" data-shot="01-little-break" href="little-visit/20261212/screenshots/en-US/01-little-break.png" target="_blank" rel="noopener" data-label="01-little-break" aria-label="Enlarge First visit"><img loading="lazy" src="little-visit/20261218/previews/en-US/01-little-break.webp" data-alt="01-little-breakAlt" alt="First visit. Milo walks onto your document when it’s time for a break." width="2880" height="1800"></a></li>
+        <li><a class="screen" data-shot="02-my-friends" href="little-visit/20261212/screenshots/en-US/02-my-friends.png" target="_blank" rel="noopener" data-label="02-my-friends" aria-label="Enlarge My Friends"><img loading="lazy" src="little-visit/20261218/previews/en-US/02-my-friends.webp" data-alt="02-my-friendsAlt" alt="My Friends. Choose a friend or turn on surprise visits in the menu bar." width="2880" height="1800"></a></li>
+        <li><a class="screen" data-shot="05-break-schedule" href="little-visit/20261212/screenshots/en-US/05-break-schedule.png" target="_blank" rel="noopener" data-label="05-break-schedule" aria-label="Enlarge Break schedule"><img loading="lazy" src="little-visit/20261218/previews/en-US/05-break-schedule.webp" data-alt="05-break-scheduleAlt" alt="Break schedule. Choose the time between visits and the length of each break." width="2880" height="1800"></a></li>
+        <li><a class="screen" data-shot="04-meet-sunny" href="little-visit/20261212/screenshots/en-US/04-meet-sunny.png" target="_blank" rel="noopener" data-label="04-meet-sunny" aria-label="Enlarge Meet Sunny"><img loading="lazy" src="little-visit/20261218/previews/en-US/04-meet-sunny.webp" data-alt="04-meet-sunnyAlt" alt="Meet Sunny. Sunny greets you with a paw. Preview any friend before choosing." width="2880" height="1800"></a></li>
+        <li><a class="screen" data-shot="03-discover-friends" href="little-visit/20261212/screenshots/en-US/03-discover-friends.png" target="_blank" rel="noopener" data-label="03-discover-friends" aria-label="Enlarge Discover Friends"><img loading="lazy" src="little-visit/20261218/previews/en-US/03-discover-friends.webp" data-alt="03-discover-friendsAlt" alt="Discover Friends. Find individual friends, the Cat Pack and the Shiba Pack." width="2880" height="1800"></a></li>
     </ul>
   </section>
   <section class="cinema" id="inside" data-label="app" aria-label="The animals walk right across your documents and spreadsheets.">
     <div class="reel">
-      <video controls tabindex="0" muted playsinline preload="none" width="1920" height="1080" poster="little-visit/20261212/store-cover.jpg" src="little-visit/20261212/videos/en-US/Little-Visit-Mac-App-Preview-EN.mp4" data-label="app" aria-label="The animals walk right across your documents and spreadsheets."></video>
+      <video controls tabindex="0" muted playsinline preload="none" width="1920" height="1080" poster="little-visit/20261212/store-cover.jpg" src="little-visit/20261218/videos/en-US.mp4" data-label="app" aria-label="The animals walk right across your documents and spreadsheets."></video>
     </div>
   </section>
   <section class="friends container" id="friends" aria-labelledby="f-title">
@@ -74,99 +68,99 @@
     <p class="intro"><span data-copy="welcome">Milo and Sunny visit for free. </span><span data-copy="visitors">Pick a favorite or let the next visit be a surprise.</span></p>
     <ul class="lineup" data-label="lineup" aria-label="Seven cats and seven dogs">
         <li id="milo" class="friend">
-          <div class="stage" style="--ar:1.2509;--size:108.38959%;--x:-4.33944%;--y:-5.42823%;--scale:0.95">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/milo.png" data-alt="miloImage" alt="Orange tabby"></div>
+          <div class="stage" style="--span:44.2">
+            <div class="animal"><img width="640" height="512" loading="lazy" src="little-visit/20261218/friends/milo.webp" data-alt="miloImage" alt="Orange tabby"></div>
           </div>
-          <h3 data-copy="milo">Milo</h3>
+          <h3><span data-copy="milo">Milo</span> <small data-copy="free">Free</small></h3>
           <p data-copy="miloAction">Takes it slow</p>
         </li>
         <li id="ash" class="friend">
-          <div class="stage" style="--ar:0.61613;--size:335.07853%;--x:-124.08377%;--y:-7.09677%;--scale:0.67">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/ash.png" data-alt="ashImage" alt="Silver tabby"></div>
+          <div class="stage" style="--span:18.13">
+            <div class="animal"><img width="386" height="624" loading="lazy" src="little-visit/20261218/friends/ash.webp" data-alt="ashImage" alt="Silver tabby"></div>
           </div>
           <h3 data-copy="ash">Ash</h3>
           <p data-copy="ashAction">Reaches out</p>
         </li>
         <li id="pearl" class="friend">
-          <div class="stage" style="--ar:2.49315;--size:150.70644%;--x:-25.74568%;--y:-76.12524%;--scale:0.89">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/pearl.png" data-alt="pearlImage" alt="Cream tabby"></div>
+          <div class="stage" style="--span:53.04">
+            <div class="animal"><img width="640" height="259" loading="lazy" src="little-visit/20261218/friends/pearl.webp" data-alt="pearlImage" alt="Cream tabby"></div>
           </div>
           <h3 data-copy="pearl">Pearl</h3>
           <p data-copy="pearlAction">Grooms, then naps</p>
         </li>
         <li id="cleo" class="friend">
-          <div class="stage" style="--ar:1.23429;--size:177.77778%;--x:-47.77778%;--y:-15.54286%;--scale:0.91">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/cleo.png" data-alt="cleoImage" alt="Calico"></div>
+          <div class="stage" style="--span:34.22">
+            <div class="animal"><img width="640" height="552" loading="lazy" src="little-visit/20261218/friends/cleo.webp" data-alt="cleoImage" alt="Calico"></div>
           </div>
           <h3 data-copy="cleo">Cleo</h3>
           <p data-copy="cleoAction">Chases a swishing tail</p>
         </li>
         <li id="luna" class="friend">
-          <div class="stage" style="--ar:1.30966;--size:416.4859%;--x:-77.65727%;--y:-184.09091%;--scale:0.69">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/luna.png" data-alt="lunaImage" alt="Siamese kitten"></div>
+          <div class="stage" style="--span:27.79">
+            <div class="animal"><img width="461" height="351" loading="lazy" src="little-visit/20261218/friends/luna.webp" data-alt="lunaImage" alt="Siamese kitten"></div>
           </div>
           <h3 data-copy="luna">Luna</h3>
           <p data-copy="lunaAction">Looks around</p>
         </li>
         <li id="nero" class="friend">
-          <div class="stage" style="--ar:1.89126;--size:197.12526%;--x:-46.91992%;--y:-93.98058%;--scale:0.76">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/nero.png" data-alt="neroImage" alt="Long-haired black kitten"></div>
+          <div class="stage" style="--span:42.35">
+            <div class="animal"><img width="640" height="336" loading="lazy" src="little-visit/20261218/friends/nero.webp" data-alt="neroImage" alt="Long-haired black kitten"></div>
           </div>
           <h3 data-copy="nero">Nero</h3>
           <p data-copy="neroAction">Curls up tight</p>
         </li>
         <li id="peach" class="friend">
-          <div class="stage" style="--ar:2.34873;--size:188.79056%;--x:-34.70993%;--y:-140.64665%;--scale:0.7">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/peach.png" data-alt="peachImage" alt="Sphynx kitten"></div>
+          <div class="stage" style="--span:55.74">
+            <div class="animal"><img width="640" height="273" loading="lazy" src="little-visit/20261218/friends/peach.webp" data-alt="peachImage" alt="Sphynx kitten"></div>
           </div>
           <h3 data-copy="peach">Peach</h3>
           <p data-copy="peachAction">Kneads with both paws</p>
         </li>
         <li id="sunny" class="friend">
-          <div class="stage" style="--ar:2.10577;--size:125.24462%;--x:-14.80757%;--y:-25.27473%;--scale:0.94">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/sunny.png" data-alt="sunnyImage" alt="Labrador pup"></div>
+          <div class="stage" style="--span:83.88">
+            <div class="animal"><img width="640" height="305" loading="lazy" src="little-visit/20261218/friends/sunny.webp" data-alt="sunnyImage" alt="Labrador pup"></div>
           </div>
-          <h3 data-copy="sunny">Sunny</h3>
+          <h3><span data-copy="sunny">Sunny</span> <small data-copy="free">Free</small></h3>
           <p data-copy="sunnyAction">Offers a paw</p>
         </li>
         <li id="doni" class="friend">
-          <div class="stage" style="--ar:2.59413;--size:180.96136%;--x:-43.35533%;--y:-134.96333%;--scale:0.81">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/doni.png" data-alt="doniImage" alt="Puppy"></div>
+          <div class="stage" style="--span:38.95">
+            <div class="animal"><img width="640" height="249" loading="lazy" src="little-visit/20261218/friends/doni.webp" data-alt="doniImage" alt="Puppy"></div>
           </div>
           <h3 data-copy="doni">Doni</h3>
           <p data-copy="doniAction">Trots over</p>
         </li>
         <li id="mocha" class="friend">
-          <div class="stage" style="--ar:2.87536;--size:193.54839%;--x:-33.16532%;--y:-160%;--scale:0.76">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/mocha.png" data-alt="mochaImage" alt="Puppy"></div>
+          <div class="stage" style="--span:38.66">
+            <div class="animal"><img width="640" height="222" loading="lazy" src="little-visit/20261218/friends/mocha.webp" data-alt="mochaImage" alt="Puppy"></div>
           </div>
           <h3 data-copy="mocha">Mocha</h3>
           <p data-copy="mochaAction">Sniffs around</p>
         </li>
         <li id="benny" class="friend">
-          <div class="stage" style="--ar:2.48413;--size:204.47284%;--x:-59.53142%;--y:-163.75661%;--scale:0.77">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/benny.png" data-alt="bennyImage" alt="Pug puppy"></div>
+          <div class="stage" style="--span:42.5">
+            <div class="animal"><img width="640" height="257" loading="lazy" src="little-visit/20261218/friends/benny.webp" data-alt="bennyImage" alt="Pug puppy"></div>
           </div>
           <h3 data-copy="benny">Benny</h3>
           <p data-copy="bennyAction">Plays, then settles</p>
         </li>
         <li id="rusty" class="friend">
-          <div class="stage" style="--ar:1.65333;--size:387.09677%;--x:-96.77419%;--y:-230.66667%;--scale:0.78">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/rusty.png" data-alt="rustyImage" alt="Shiba puppy"></div>
+          <div class="stage" style="--span:35.97">
+            <div class="animal"><img width="498" height="288" loading="lazy" src="little-visit/20261218/friends/rusty.webp" data-alt="rustyImage" alt="Shiba puppy"></div>
           </div>
           <h3 data-copy="rusty">Rusty</h3>
           <p data-copy="rustyAction">Plays, then dozes</p>
         </li>
         <li id="jett" class="friend">
-          <div class="stage" style="--ar:1.15556;--size:527.47253%;--x:-116.75824%;--y:-207.93651%;--scale:0.77">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/jett.png" data-alt="jettImage" alt="Shiba puppy"></div>
+          <div class="stage" style="--span:26.81">
+            <div class="animal"><img width="386" height="290" loading="lazy" src="little-visit/20261218/friends/jett.webp" data-alt="jettImage" alt="Shiba puppy"></div>
           </div>
           <h3 data-copy="jett">Jett</h3>
           <p data-copy="jettAction">Loves to run</p>
         </li>
         <li id="snow" class="friend">
-          <div class="stage" style="--ar:1.62162;--size:533.33333%;--x:-135.55556%;--y:-268.01802%;--scale:0.78">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/snow.png" data-alt="snowImage" alt="Shiba puppy"></div>
+          <div class="stage" style="--span:31.11">
+            <div class="animal"><img width="448" height="277" loading="lazy" src="little-visit/20261218/friends/snow.webp" data-alt="snowImage" alt="Shiba puppy"></div>
           </div>
           <h3 data-copy="snow">Snow</h3>
           <p data-copy="snowAction">Hops up close</p>
@@ -174,15 +168,15 @@
     </ul>
     <ul class="packs" data-label="packs" aria-label="Friends who visit together">
         <li id="cats" class="friend">
-          <div class="stage" style="--ar:3.11909;--size:116.36364%;--x:-7.93939%;--y:-76.18147%;--scale:1">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/cats.png" data-alt="catsImage" alt="Three cats together"></div>
+          <div class="stage" style="--span:87.76">
+            <div class="animal"><img width="1120" height="358" loading="lazy" src="little-visit/20261218/friends/cats.webp" data-alt="catsImage" alt="Three cats together"></div>
           </div>
           <h3 data-copy="cats">Cat Pack</h3>
           <p data-copy="catsAction">Ash, Pearl and Cleo snuggle up for a nap.</p>
         </li>
         <li id="shibas" class="friend">
-          <div class="stage" style="--ar:4.56311;--size:136.17021%;--x:-21.70213%;--y:-224.27184%;--scale:1">
-            <div class="animal"><img width="1920" height="1080" loading="lazy" src="little-visit/20261212/friends/shibas.png" data-alt="shibasImage" alt="Three Shibas together"></div>
+          <div class="stage" style="--span:98.93">
+            <div class="animal"><img width="1120" height="260" loading="lazy" src="little-visit/20261218/friends/shibas.webp" data-alt="shibasImage" alt="Three Shibas together"></div>
           </div>
           <h3 data-copy="shibas">Shiba Pack</h3>
           <p data-copy="shibasAction">Rusty, Jett and Snow tumble around together.</p>
@@ -193,7 +187,7 @@
   <section id="start" class="start container">
     <div>
       <h2 data-copy="byeSoon">See you in January.</h2>
-      <p><span data-copy="launch">Cat Break for Mac becomes Little Visit </span><span data-copy="planned">in an update planned for January 15, 2027.</span></p>
+      <p class="plan"><span data-copy="launch">Cat Break for Mac becomes Little Visit </span><span data-copy="planned">in an update planned for January 15, 2027.</span></p>
       <a class="primary" href="#friends" data-copy="finalSoon">Meet the friends</a>
       <small data-copy="policy">Requires macOS 26 or later. Offers in-app purchases.</small>
     </div>
@@ -203,25 +197,19 @@
 <footer class="container">
   <nav data-label="foot" aria-label="Help">
     <a href="#top" lang="en">Little Visit</a>
-    <div><a href="mailto:music.bk@gmail.com" data-copy="support">Contact</a><a href="?lang=en#privacy-en" data-copy="privacy">Privacy</a></div>
+    <div><a href="#support-en" data-copy="support">Contact</a><a href="#privacy-en" data-copy="privacy">Privacy</a></div>
   </nav>
 </footer>
-<section class="container notice" lang="en" id="privacy-en"><div class="wrap privacy-content"><div><p class="eyebrow">Privacy</p><h2>Privacy, kept simple.</h2></div><p>Your settings and break history stay on your Mac. Little Visit (Cat Break) has no account, ads, or analytics.</p></div></section>
-<section class="container notice" lang="en" id="support-en"><div><p class="eyebrow">Support</p><h2>Need a hand?</h2><p>For help with Little Visit (Cat Break), send us an email.</p></div><a class="text-link" href="mailto:music.bk@gmail.com">Email support <span aria-hidden="true">↗</span></a></section>
-<section class="container notice" lang="ko" id="privacy-ko"><div class="wrap privacy-content"><div><p class="eyebrow">개인정보</p><h2>개인정보도 간단하게.</h2></div><p>설정과 휴식 기록은 Mac에 저장돼요. 계정·광고·분석 기능은 없어요.</p></div></section>
-<section class="container notice" lang="ko" id="support-ko"><div><p class="eyebrow">문의</p><h2>도움이 필요하신가요?</h2><p>Little Visit (Cat Break) 사용에 관한 문의를 이메일로 보내주세요.</p></div><a class="text-link" href="mailto:music.bk@gmail.com">이메일 문의 <span aria-hidden="true">↗</span></a></section>
-<section class="container notice" lang="ja" id="privacy-ja"><div class="wrap privacy-content"><div><p class="eyebrow">プライバシー</p><h2>プライバシーもシンプルに。</h2></div><p>設定と休憩の記録はMacに保存されます。アカウント、広告、解析機能はありません。</p></div></section>
-<section class="container notice" lang="ja" id="support-ja"><div><p class="eyebrow">サポート</p><h2>お困りですか？</h2><p>Little Visit (Cat Break)についてのご質問はメールでお知らせください。</p></div><a class="text-link" href="mailto:music.bk@gmail.com">サポートにメール <span aria-hidden="true">↗</span></a></section>
-<section class="container notice" lang="fr" id="privacy-fr"><div class="wrap privacy-content"><div><p class="eyebrow">Confidentialité</p><h2>La confidentialité, simplement.</h2></div><p>Vos réglages et l’historique des pauses restent sur votre Mac. Little Visit (Cat Break) n’a ni compte, ni publicité, ni outil d’analyse.</p></div></section>
-<section class="container notice" lang="fr" id="support-fr"><div><p class="eyebrow">Assistance</p><h2>Besoin d’aide ?</h2><p>Pour toute question sur Little Visit (Cat Break), envoyez-nous un e-mail.</p></div><a class="text-link" href="mailto:music.bk@gmail.com">Contacter l’assistance <span aria-hidden="true">↗</span></a></section>
-<template id="after-launch">    <p class="message"><span data-copy="first">Mid-sentence, </span><span data-copy="second">your break walks in.</span></p>
-    <div class="actions"><a class="primary" data-store href="https://apps.apple.com/app/id6814966578" data-copy="get">Get it free for Mac</a></div>
-
-    <div class="details">
-      <h2 data-copy="bye">See you on your next break.</h2>
-      <a class="primary" data-store href="https://apps.apple.com/app/id6814966578" data-copy="final">Free on the Mac App Store</a>
-      <small data-copy="policy">Requires macOS 26 or later. Offers in-app purchases.</small>
-    </div></template>
-<script src="little-visit/20261212/site.js"></script>
+<noscript><style>.notice:not(:target){display:none}</style><section class="container notice" id="support-ko" lang="ko"><h2>문의</h2><p>Little Visit(Cat Break) 사용에 관한 문의를 이메일로 보내주세요.</p><a href="mailto:music.bk@gmail.com">music.bk@gmail.com</a></section><section class="container notice" id="privacy-ko" lang="ko"><h2>개인정보 처리방침</h2><p>설정과 휴식 기록은 Mac에 저장돼요. 계정·광고·분석 기능은 없어요.</p></section><section class="container notice" id="support-en" lang="en"><h2>Contact</h2><p>For help with Little Visit (Cat Break), send us an email.</p><a href="mailto:music.bk@gmail.com">music.bk@gmail.com</a></section><section class="container notice" id="privacy-en" lang="en"><h2>Privacy</h2><p>Your settings and break history stay on your Mac. Little Visit (Cat Break) has no account, ads, or analytics.</p></section><section class="container notice" id="support-ja" lang="ja"><h2>お問い合わせ</h2><p>Little Visit（Cat Break）についてのご質問はメールでお知らせください。</p><a href="mailto:music.bk@gmail.com">music.bk@gmail.com</a></section><section class="container notice" id="privacy-ja" lang="ja"><h2>プライバシーポリシー</h2><p>設定と休憩の記録はMacに保存されます。アカウント、広告、解析機能はありません。</p></section><section class="container notice" id="support-zh-Hans" lang="zh-Hans"><h2>联系我们</h2><p>使用 Little Visit（Cat Break）时有任何问题，欢迎发邮件联系我们。</p><a href="mailto:music.bk@gmail.com">music.bk@gmail.com</a></section><section class="container notice" id="privacy-zh-Hans" lang="zh-Hans"><h2>隐私政策</h2><p>你的设置和休息记录只保存在你的 Mac 上。Little Visit（Cat Break）无需注册账号，没有广告，也没有分析功能。</p></section><section class="container notice" id="support-zh-Hant" lang="zh-Hant"><h2>聯絡我們</h2><p>使用 Little Visit（Cat Break）時有任何問題，歡迎來信告訴我們。</p><a href="mailto:music.bk@gmail.com">music.bk@gmail.com</a></section><section class="container notice" id="privacy-zh-Hant" lang="zh-Hant"><h2>隱私權政策</h2><p>你的設定和休息紀錄只會儲存在你的 Mac 上。Little Visit（Cat Break）不需要帳號，沒有廣告，也沒有分析功能。</p></section></noscript>
+<section class="container notice" data-notice="privacy" tabindex="-1" hidden>
+  <p data-copy="privacy">Privacy</p><h2 data-copy="privacyTitle">Privacy, kept simple.</h2>
+  <p data-copy="privacyText">Your settings and break history stay on your Mac. Little Visit (Cat Break) has no account, ads, or analytics.</p>
+</section>
+<section class="container notice" data-notice="support" tabindex="-1" hidden>
+  <p data-copy="support">Contact</p><h2 data-copy="supportTitle">Need a hand?</h2>
+  <p data-copy="supportText">For help with Little Visit (Cat Break), send us an email.</p>
+  <a href="mailto:music.bk@gmail.com" data-copy="mail">Email support</a>
+</section>
+<script src="little-visit/20261218/site.js"></script>
 </body>
 </html>
