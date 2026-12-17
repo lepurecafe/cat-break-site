@@ -1,0 +1,41 @@
+name: Little Visit launch
+on:
+  # UTC, equivalent to 00:05 through 23:05 KST on January 15.
+  # The script independently enforces January 15, 2027 in Korea.
+  schedule:
+    - cron: '5 15-23 14 1 *'
+    - cron: '5 0-14 15 1 *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: little-visit-launch
+  cancel-in-progress: false
+
+jobs:
+  rehearsal:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check approved files, public page and storefronts without deploying
+        run: python3 .github/little-visit/release.py
+
+  cutover:
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pages: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Publish only on the approved day after availability in all regions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/little-visit/release.py
