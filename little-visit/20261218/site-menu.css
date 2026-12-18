@@ -161,6 +161,7 @@ body:lang(ja) { word-break:normal; line-break:strict; }
 .animal { position:relative; flex:none; width:calc(var(--span) * var(--cm)); }
 .animal::before { content:""; position:absolute; inset:94% 1% -5%; background:radial-gradient(ellipse,var(--shade),var(--fog) 68%); }
 .animal img { position:relative; width:100%; height:auto; }
+#milo .animal img { filter:brightness(.94) saturate(1.5) contrast(1.04); }
 .friend small { color:var(--color-accent); font-size:13px; font-weight:550; letter-spacing:0; vertical-align:middle; }
 .friend h3 { font-size:clamp(19px,1.5vw,25px); margin:var(--space-md) auto var(--space-2xs); font-weight:620; }
 .friend p { color:var(--color-muted); font-size:clamp(14px,1.07vw,17px); line-height:1.5; text-wrap:balance; }
