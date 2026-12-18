@@ -104,7 +104,9 @@ const messages = {
   "free": ["무료","Free","無料","免费","免費"],
   "launchStatus": ["곧 만나요.","Coming soon.","まもなく公開。","即将推出","即將推出"],
   "privacyTitle": ["개인정보도 간단하게.","Privacy, kept simple.","プライバシーもシンプルに。","隐私保护，很简单。","隱私保護，很簡單。"],
-  "privacyText": ["설정과 휴식 기록은 Mac에 저장돼요. 계정·광고·분석 기능은 없어요.","Your settings and break history stay on your Mac. No accounts, ads, or analytics.","設定と休憩の記録はMacに保存されます。アカウント、広告、解析機能はありません。","设置和休息记录仅保存在你的 Mac 上。无需账号，没有广告或分析功能。","設定和休息紀錄只會儲存在你的 Mac 上。不需帳號，沒有廣告或分析功能。"],
+  "privacyText": ["설정과 다음 방문에 필요한 정보는 Mac에 저장해요.","Your Mac stores your settings and the details needed for the next visit.","設定と次の訪問に必要な情報は、お使いのMacに保存します。","你的设置和安排下次来访所需的信息会保存在 Mac 上。","你的設定和下次來訪所需的資訊會儲存在 Mac 上。"],
+  "privacyHistory": ["완료한 휴식 기록은 새로 쌓지 않아요. 별도 앱 계정이나 광고·분석 기능은 없어요.","We don’t log completed breaks. There’s no app account, advertising or analytics.","休憩の履歴は新たに残しません。専用アカウントや広告、利用分析はありません。","不再记录已结束的休息。无需注册应用账号，没有广告，也不分析你的使用情况。","不再新增休息紀錄。無須另外註冊帳號，也沒有廣告或使用情況分析。"],
+  "privacyApple": ["구입과 영상 다운로드에는 Apple 서비스를 이용해요.","Purchases and video downloads use Apple services.","購入と動画のダウンロードにはAppleのサービスを利用します。","购买和下载视频时会使用 Apple 的服务。","購買和下載影片時會使用 Apple 的服務。"],
   "supportTitle": ["도움이 필요하신가요?","Need a hand?","お困りですか？","需要帮忙吗？","需要幫忙嗎？"],
   "supportText": ["Little Visit(Cat Break) 사용에 관한 문의를 이메일로 보내주세요.","For help with Little Visit (Cat Break), send us an email.","Little Visit（Cat Break）についてのご質問はメールでお知らせください。","使用 Little Visit（Cat Break）时有任何问题，欢迎发邮件联系我们。","使用 Little Visit（Cat Break）時有任何問題，歡迎來信告訴我們。"],
   "mail": ["이메일 문의","Email support","サポートにメール","发送邮件","寄送電子郵件"]
