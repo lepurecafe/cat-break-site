@@ -11,7 +11,7 @@ header nav { height: 82px; padding: 0; }
 h1 { font: 680 clamp(2.4rem, 4.6vw, 3.6rem)/1.15 var(--font-body); letter-spacing: -.048em; }
 h1:lang(en) { font: 400 clamp(3.5rem, 6vw, 5rem)/1 var(--font-display); }
 .intro { margin: 20px 0 24px; max-width: 44ch; font-size: 1.18rem; line-height: 1.62; color: var(--color-ink-2); }
-.contact img { width: 100%; filter: brightness(.86) saturate(1.66) contrast(1.08); }
+.contact img { width: 90%; justify-self: center; }
 .email { display: flex; gap: 4px 18px; flex-wrap: wrap; align-items: center; }
 .email a, #copy { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; font-weight: 550; }
 .email a {
@@ -50,7 +50,7 @@ footer nav { color: var(--color-muted); }
   header nav { height: 68px; }
   .contact, .guide { display: block; }
   .contact { padding: 38px 0 0; }
-  .contact img { max-width: 320px; margin: 22px auto -4px; }
+  .contact img { max-width: 278px; margin: 22px auto 0; }
   .intro { margin: 16px 0 18px; font-size: 1.06rem; }
   .tip { font-size: .94rem; margin-top: 12px; }
   .guide { padding: 32px 0 44px; }
